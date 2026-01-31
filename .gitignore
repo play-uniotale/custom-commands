@@ -1,5 +1,15 @@
-# Ignore Gradle project-specific cache directory
-.gradle
+# Gradle / build outputs
+.gradle/
+**/build/
+**/bin/
+out/
 
-# Ignore Gradle build output directory
-build
+# IDE
+.idea/
+*.iml
+
+# Kotlin cache / logs
+.kotlin/
+
+# Local libs
+app/libs/HytaleServer.jar
