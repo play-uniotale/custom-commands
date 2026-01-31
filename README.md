@@ -81,3 +81,8 @@ unio:ucc
 - Use `/commands` to browse commands and click to paste into chat.
 - Use `/ucc ui` to create and edit aliases in‑game.
 - If you change the config manually, run `/ucc reload`.
+
+## UnioTale
+Play on the UnioTale server:
+
+- **IP:** `play.uniotale.com`
