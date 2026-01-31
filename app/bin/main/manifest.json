@@ -1,0 +1,20 @@
+{
+    "Group": "UnioTale",
+    "Name": "UnioCustomCommands",
+    "Version": "1.0.0",
+    "Description": "Custom command alias system for Hytale using TaleLib.",
+    "Authors": [
+        {
+            "Name": "UnioTale"
+        }
+    ],
+    "Website": "",
+    "ServerVersion": "*",
+    "Dependencies": {
+        "SSquadTeam:TaleLib": "*"
+    },
+    "OptionalDependencies": {},
+    "DisabledByDefault": false,
+    "Main": "uniocustomcommands.UnioCustomCommands",
+    "IncludesAssetPack": true
+}

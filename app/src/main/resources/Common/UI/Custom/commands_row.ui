@@ -1,0 +1,123 @@
+$C = "Common.ui";
+
+Group {
+  LayoutMode: Left;
+  Padding: (Left: 4, Right: 4, Top: 2, Bottom: 2);
+  Anchor: (Height: 70);
+
+  Button #CommandButton0 {
+    Anchor: (Width: 220, Height: 62);
+    Padding: (Left: 8, Right: 8, Top: 0, Bottom: 4);
+    Style: ButtonStyle(
+      Default: (Background: #1B2A3A(0.25)),
+      Hovered: (Background: #22364B(0.6)),
+      Pressed: (Background: #152233(0.8))
+    );
+
+    Group {
+      LayoutMode: Top;
+      Anchor: (Width: 200, Height: 58);
+      Padding: (Top: 5);
+
+      Label #CommandLabel0 {
+        Anchor: (Width: 200, Height: 16);
+        Style: (
+          FontSize: 13,
+          RenderBold: true,
+          TextColor: #ffffff
+        );
+        Text: "/command";
+      }
+
+      Label #DescriptionLabel0 {
+        Anchor: (Width: 200, Height: 38);
+        Style: (
+          FontSize: 11,
+          TextColor: #c5cbd2
+        );
+        Padding: (Top: 6);
+        Text: "Description.";
+      }
+    }
+  }
+
+  Label {
+    Anchor: (Width: 10, Height: 62);
+  }
+
+  Button #CommandButton1 {
+    Anchor: (Width: 220, Height: 62);
+    Padding: (Left: 8, Right: 8, Top: 0, Bottom: 4);
+    Style: ButtonStyle(
+      Default: (Background: #1B2A3A(0.25)),
+      Hovered: (Background: #22364B(0.6)),
+      Pressed: (Background: #152233(0.8))
+    );
+
+    Group {
+      LayoutMode: Top;
+      Anchor: (Width: 200, Height: 58);
+      Padding: (Top: 5);
+
+      Label #CommandLabel1 {
+        Anchor: (Width: 200, Height: 16);
+        Style: (
+          FontSize: 13,
+          RenderBold: true,
+          TextColor: #ffffff
+        );
+        Text: "/command";
+      }
+
+      Label #DescriptionLabel1 {
+        Anchor: (Width: 200, Height: 38);
+        Style: (
+          FontSize: 11,
+          TextColor: #c5cbd2
+        );
+        Padding: (Top: 6);
+        Text: "Description.";
+      }
+    }
+  }
+
+  Label {
+    Anchor: (Width: 10, Height: 62);
+  }
+
+  Button #CommandButton2 {
+    Anchor: (Width: 220, Height: 62);
+    Padding: (Left: 8, Right: 8, Top: 0, Bottom: 4);
+    Style: ButtonStyle(
+      Default: (Background: #1B2A3A(0.25)),
+      Hovered: (Background: #22364B(0.6)),
+      Pressed: (Background: #152233(0.8))
+    );
+
+    Group {
+      LayoutMode: Top;
+      Anchor: (Width: 200, Height: 58);
+      Padding: (Top: 5);
+
+      Label #CommandLabel2 {
+        Anchor: (Width: 200, Height: 16);
+        Style: (
+          FontSize: 13,
+          RenderBold: true,
+          TextColor: #ffffff
+        );
+        Text: "/command";
+      }
+
+      Label #DescriptionLabel2 {
+        Anchor: (Width: 200, Height: 38);
+        Style: (
+          FontSize: 11,
+          TextColor: #c5cbd2
+        );
+        Padding: (Top: 6);
+        Text: "Description.";
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+$C = "Common.ui";
+
+Group {
+  LayoutMode: Left;
+  Padding: (Left: 8, Right: 8, Top: 6, Bottom: 6);
+  Anchor: (Height: 44);
+
+  Button #CategoryButton {
+    Anchor: (Width: 230, Height: 40);
+    Padding: (Left: 12, Right: 12, Top: 5, Bottom: 5);
+    Style: ButtonStyle(
+      Default: (Background: #1B2A3A(0.6)),
+      Hovered: (Background: #22364B(0.8)),
+      Pressed: (Background: #152233(0.9))
+    );
+
+    Label #CategoryLabel {
+      Anchor: (Width: 210, Height: 26);
+      Style: (
+        FontSize: 18,
+        TextColor: #ffffff(0.9)
+      );
+      Text: "category";
+    }
+  }
+}

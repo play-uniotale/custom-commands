@@ -1,0 +1,26 @@
+$C = "Common.ui";
+
+Group {
+  LayoutMode: Left;
+  Padding: (Left: 4, Right: 4, Top: 2, Bottom: 2);
+  Anchor: (Height: 24);
+
+  Button #SubcategoryButton {
+    Anchor: (Width: 220, Height: 22);
+    Padding: (Left: 8, Right: 8, Top: 2, Bottom: 2);
+    Style: ButtonStyle(
+      Default: (Background: #1B2A3A(0.4)),
+      Hovered: (Background: #22364B(0.7)),
+      Pressed: (Background: #152233(0.9))
+    );
+
+    Label #SubcategoryLabel {
+      Anchor: (Width: 200, Height: 18);
+      Style: (
+        FontSize: 12,
+        TextColor: #d0d7e0
+      );
+      Text: "subcategory";
+    }
+  }
+}

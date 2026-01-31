@@ -1,0 +1,54 @@
+$C = "Common.ui";
+
+Group {
+  LayoutMode: Left;
+  Padding: (Left: 6, Right: 6, Top: 2, Bottom: 2);
+  Anchor: (Height: 26);
+
+  Button #SelectButton {
+    Anchor: (Width: 140, Height: 22);
+    Padding: (Left: 6, Right: 6, Top: 2, Bottom: 2);
+    Background: (Color: #1B2A3A(0.8));
+    Style: ButtonStyle(
+      Default: (Background: #1B2A3A(0.8)),
+      Hovered: (Background: #22364B(0.8)),
+      Pressed: (Background: #152233(0.9))
+    );
+
+    Label #SelectLabel {
+      Anchor: (Width: 140, Height: 22);
+      Style: (
+        FontSize: 12,
+        TextColor: #ffffff(0.9),
+        HorizontalAlignment: Center
+      );
+    }
+  }
+
+  Label {
+    Anchor: (Width: 25, Height: 22);
+  }
+
+  Label #CommandText {
+    FlexWeight: 1;
+    Anchor: (Height: 22);
+    Style: (
+      FontSize: 12,
+      TextColor: #ffffff(0.9)
+    );
+  }
+
+  Label #DescText {
+    Anchor: (Width: 220, Height: 22);
+    Style: (
+      FontSize: 12,
+      TextColor: #cccccc
+    );
+  }
+
+  $C.@TextButton #EditButton {
+    Text: "Edit";
+    Anchor: (Width: 60, Height: 22);
+    Padding: (Left: 6, Right: 6, Top: 2, Bottom: 2);
+  }
+}

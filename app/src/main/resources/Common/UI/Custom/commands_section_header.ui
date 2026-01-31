@@ -1,0 +1,17 @@
+$C = "Common.ui";
+
+Group {
+  LayoutMode: Left;
+  Padding: (Left: 8, Right: 8, Top: 10, Bottom: 6);
+  Anchor: (Height: 26);
+
+  Label #SectionLabel {
+    Anchor: (Width: 700, Height: 22);
+    Style: (
+      FontSize: 12,
+      RenderBold: true,
+      TextColor: #f5d442
+    );
+    Text: "CATEGORY:SUBCATEGORY";
+  }
+}
